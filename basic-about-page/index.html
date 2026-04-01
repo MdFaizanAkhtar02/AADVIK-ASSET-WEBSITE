@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Aadvik Asset Distribution Pvt Ltd</title>
+    <meta name="description" content="AMFI authorized mutual fund distributor in Kolkata. Expert guidance for your financial journey.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">AADVIK</span>
+                <span class="logo-subtext">Asset Distribution</span>
+            </a>
+            
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span class="hamburger"></span>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#">Home</a></li>
+                <li><a href="#" class="active">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            
+            <button class="theme-toggle" onclick="toggleTheme()">
+                <span class="sun-icon">&#9728;</span>
+                <span class="moon-icon">&#9790;</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <span class="badge">AMFI Authorized</span>
+            <h1>Why Choose Us</h1>
+            <p class="hero-text">
+                Choose us for expert, AMFI-certified guidance and a personalized approach to your investments. 
+                We provide transparent, tailored solutions to help you achieve your financial goals with confidence.
+            </p>
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive financial solutions tailored for your needs</p>
+            
+            <!-- Mobile Tabs -->
+            <div class="service-tabs">
+                <button class="tab-btn active" onclick="showService('mutual')">Mutual Fund</button>
+                <button class="tab-btn" onclick="showService('fixed')">Fixed Instruments</button>
+                <button class="tab-btn" onclick="showService('nps')">NPS</button>
+            </div>
+            
+            <!-- Service Cards -->
+            <div class="services-grid">
+                <div class="service-card" id="mutual">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3>Mutual Fund</h3>
+                    <p>Mutual funds offer diversified investments managed by professionals for balanced growth. Pool your money with other investors to access a professionally managed portfolio of stocks, bonds, and other securities.</p>
+                    <ul class="service-features">
+                        <li>Professional Management</li>
+                        <li>Diversification</li>
+                        <li>Liquidity</li>
+                        <li>Flexibility</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Contact Us</a>
+                </div>
+                
+                <div class="service-card" id="fixed">
+                    <div class="service-icon gold">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h3>Fixed Instruments</h3>
+                    <p>Fixed instruments provide stable, predictable returns with minimal risk. Ideal for conservative investors seeking steady income and capital preservation over time.</p>
+                    <ul class="service-features">
+                        <li>Guaranteed Returns</li>
+                        <li>Capital Protection</li>
+                        <li>Regular Income</li>
+                        <li>Low Risk</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Contact Us</a>
+                </div>
+                
+                <div class="service-card" id="nps">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>National Pension System</h3>
+                    <p>NPS is a government-backed scheme for secure, long-term retirement savings. Build your retirement corpus with tax benefits and flexible investment options.</p>
+                    <ul class="service-features">
+                        <li>Tax Benefits</li>
+                        <li>Government Backed</li>
+                        <li>Flexible Options</li>
+                        <li>Retirement Security</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Aadvik</h2>
+            <p class="section-subtitle">Your trusted partner in financial growth</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M9 12l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3>Safe & Secure</h3>
+                    <p>Safe and secure investments for your peace of mind.</p>
+                    <a href="#" class="link">Know More &rarr;</a>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon gold">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h3>24x7 Support</h3>
+                    <p>24/7 support for your investment needs, anytime, anywhere.</p>
+                    <a href="#" class="link">Know More &rarr;</a>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                            <polyline points="17 6 23 6 23 12"/>
+                        </svg>
+                    </div>
+                    <h3>Growth</h3>
+                    <p>Invest in mutual funds for diversified growth.</p>
+                    <a href="#" class="link">Know More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AMFI Section -->
+    <section class="amfi-section">
+        <div class="container">
+            <div class="amfi-content">
+                <div class="amfi-badge">
+                    <span class="badge-large">AMFI</span>
+                    <span>Authorized Distributor</span>
+                </div>
+                <div class="amfi-text">
+                    <h2>AMFI Certified Excellence</h2>
+                    <p>As an AMFI-authorized mutual fund distributor, we adhere to the highest standards of ethics and professionalism. Our certification ensures that you receive expert guidance backed by regulatory compliance.</p>
+                    <p class="location"><strong>Proudly serving Kolkata</strong> - #1 Mutual Fund Distributor</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-card">
+                <h2>Ready to Start Your Financial Journey?</h2>
+                <p>Get personalized investment advice from our AMFI-certified experts</p>
+                <a href="tel:+919830060355" class="btn btn-primary btn-large">Request Callback</a>
+                <p class="cta-phone">Or call us: +91-9830060355</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">AADVIK</span>
+                    <p>Your trusted AMFI-authorized mutual fund distributor in Kolkata.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>H-350, Baishnabghata Patuli Township, Kolkata - 700094</p>
+                    <p>Email: reachus@aadvikasset.com</p>
+                    <p>Phone: +91-9830060355</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aadvik Asset Distribution Pvt Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
